@@ -1,13 +1,13 @@
 <h1 align="center">Claude Auto-Resume</h1>
 
-<p align="center">Hit your Claude Code limit? Set a timer. When it ends, that chat sends <code>continue</code>, or the prompt you left in its box, for you.</p>
+<p align="center">Hit your Claude Code limit? Set a timer. When it ends, that chat sends <code>continue</code>, or your own custom message with its attached files and images, for you.</p>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume"><img src="https://badgen.net/vs-marketplace/v/ashraful.claude-auto-resume?label=Marketplace&color=D97757" alt="Marketplace version"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume"><img src="https://badgen.net/vs-marketplace/i/ashraful.claude-auto-resume?label=Installs&color=D97757" alt="Installs"></a>
 </p>
 
-<p align="center"><img src="images/demo.gif" alt="Setting a timer on a chat, then the chat sending continue by itself when the timer ends"></p>
+<p align="center"><img src="images/demo.gif" alt="Writing a message with an attached file, setting a timer on the chat, then the chat sending that message by itself when the timer ends"></p>
 
 ## Install
 
@@ -68,9 +68,9 @@ After the time, the menu asks what the chat should send when the timer ends:
 | Choice | What happens |
 |---|---|
 | **Send "continue"** | Types `continue` and presses Enter |
-| **Send what's in the chat box** | Presses Enter on your prompt and attachments, exactly as you left them |
+| **Send what's in the chat box** | Sends your own custom message with its attached files and images, exactly as you left them |
 
-For the second choice, write your prompt and attach your files in the chat box first, then start the timer. Keep that chat tab open and leave the box as it is. If the box is empty when the timer ends (a window reload can clear it), nothing is sent.
+For a custom message, write it and attach your files or images in the chat box first, then start the timer. Keep that chat tab open and leave the box as it is. If the box is empty when the timer ends (a window reload can clear it), nothing is sent.
 
 **Another chat?** Open it and repeat. Every chat has its own timer. **Change** or **Stop** a timer from the same menu.
 

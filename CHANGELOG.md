@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- The description, README and demo now show sending your own custom message with attached files and images.
+
 ## 0.2.0
 
 - New choice when starting a timer: send what is in the chat box (your prompt and attachments) instead of `continue`.
