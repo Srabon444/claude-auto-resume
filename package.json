@@ -1,8 +1,8 @@
 {
   "name": "claude-auto-resume",
   "displayName": "Claude Auto-Resume",
-  "description": "Pick a duration per Claude Code chat; when it ends, \"continue\" (or the prompt you left in the chat box) is sent in that chat, so work resumes after a usage limit resets.",
-  "version": "0.2.0",
+  "description": "Set a timer per Claude Code chat. When your usage limit resets, it sends \"continue\" or your own custom message with its attached files and images, so work resumes on its own.",
+  "version": "0.2.1",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
@@ -29,6 +29,8 @@
     "claude code",
     "auto resume",
     "scheduler",
+    "auto continue",
+    "custom message",
     "rate limit"
   ],
   "extensionKind": [
