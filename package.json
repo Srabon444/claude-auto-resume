@@ -2,7 +2,7 @@
   "name": "claude-auto-resume",
   "displayName": "Claude Auto-Resume",
   "description": "Set a timer per Claude Code chat. When your usage limit resets, it sends \"continue\" or your own custom message with its attached files and images, so work resumes on its own.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
