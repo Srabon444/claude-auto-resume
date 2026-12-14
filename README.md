@@ -1,10 +1,27 @@
-<h1 align="center">Claude Auto-Resume</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" alt="Claude Auto-Resume" width="585">
+  </picture>
+</p>
 
 <p align="center">Hit your Claude Code limit? Set a timer. When it ends, that chat sends <code>continue</code>, or your own custom message with its attached files and images, for you.</p>
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume"><img src="https://badgen.net/vs-marketplace/v/ashraful.claude-auto-resume?label=Marketplace&color=D97757" alt="Marketplace version"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume"><img src="https://badgen.net/vs-marketplace/i/ashraful.claude-auto-resume?label=Installs&color=D97757" alt="Installs"></a>
+  <img alt="VS Code ^1.94" src="https://img.shields.io/badge/VS%20Code-%5E1.94-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white">
+  <a href="https://github.com/Srabon444/claude-auto-resume/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Srabon444/claude-auto-resume?style=flat-square&label=release"></a>
+  <a href="LICENSE"><img alt="license MIT" src="https://img.shields.io/badge/license-MIT-7a3520?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=ashraful.claude-auto-resume">Marketplace</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#use">Use</a> ·
+  <a href="#settings">Settings</a> ·
+  <a href="#good-to-know">Good to know</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center"><img src="images/demo.gif" alt="Writing a message with an attached file, setting a timer on the chat, then the chat sending that message by itself when the timer ends"></p>
